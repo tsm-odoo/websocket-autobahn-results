@@ -1,0 +1,61 @@
+{
+   "agent": "Threaded Server",
+   "behavior": "FAILED",
+   "behaviorClose": "FAILED",
+   "case": 127,
+   "closedByMe": false,
+   "createStats": true,
+   "createWirelog": true,
+   "description": "Send a text message with payload which is not valid UTF-8 in one fragment.<br><br>Payload: 0xf08080",
+   "droppedByMe": true,
+   "duration": 1778570408680,
+   "expectation": "The connection is failed immediately, since the payload is not valid UTF-8.",
+   "expected": {},
+   "expectedClose": {},
+   "failedByMe": false,
+   "httpRequest": "GET /websocket HTTP/1.1\r\nUser-Agent: AutobahnTestSuite/25.10.1-0.10.9\r\nHost: 127.0.0.1:8069\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nPragma: no-cache\r\nCache-Control: no-cache\r\nSec-WebSocket-Key: AUtxf4XKo3uAm4NVyvDdMw==\r\nSec-WebSocket-Version: 13\r\n\r\n",
+   "httpResponse": "HTTP/1.1 400 BAD REQUEST\r\nServer: Werkzeug/3.0.1 Python/3.12.1\r\nDate: Tue, 12 May 2026 07:20:08 GMT\r\nContent-Type: text/html; charset=utf-8\r\nContent-Length: 125\r\nConnection: close\r\n\r\n",
+   "id": "6.14.3",
+   "isServer": false,
+   "localCloseCode": null,
+   "localCloseReason": null,
+   "received": [],
+   "remoteCloseCode": null,
+   "remoteCloseReason": null,
+   "reportCompressionRatio": false,
+   "reportTime": false,
+   "result": "Actual events differ from any expected.",
+   "resultClose": "The WebSocket opening handshake was never completed!",
+   "rxFrameStats": {},
+   "rxOctetStats": {
+      "308": 1
+   },
+   "started": "2026-05-12T07:20:08.677Z",
+   "trafficStats": null,
+   "txFrameStats": {},
+   "txOctetStats": {
+      "251": 1
+   },
+   "wasClean": false,
+   "wasCloseHandshakeTimeout": false,
+   "wasNotCleanReason": "WebSocket connection upgrade failed (400 - BADREQUEST)",
+   "wasOpenHandshakeTimeout": false,
+   "wasServerConnectionDropTimeout": false,
+   "wirelog": [
+      [
+         "TO",
+         [
+            251,
+            "474554202f776562736f636b657420485454502f312e310d0a557365722d4167656e743a204175746f6261686e5465737453756974652f32352e31302e312d30 ..."
+         ],
+         false
+      ],
+      [
+         "RO",
+         [
+            308,
+            "485454502f312e31203430302042414420524551554553540d0a5365727665723a205765726b7a6575672f332e302e3120507974686f6e2f332e31322e310d0a ..."
+         ]
+      ]
+   ]
+}
